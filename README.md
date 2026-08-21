@@ -1,3 +1,5 @@
+
+
 # CrIRCd - IRCD (daemon) in Crystal
 
 A Crystal IRC server implementation that follows IRC protocol specifications. While not yet 100% spec-compliant, it provides a solid foundation for IRC server functionality.
@@ -270,8 +272,8 @@ CrIRCd supports secure connections using SSL/TLS for both clients and server-to-
    ssl:
      enabled: true
      port: 6697
-     cert_file: "ssl/server.crt"
-     key_file: "ssl/server.key"
+     cert_file: "ssl/server1/server.crt"
+     key_file: "ssl/server1/server.key"
      starttls: true
    ```
 
